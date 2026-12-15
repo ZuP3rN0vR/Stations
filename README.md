@@ -1,4 +1,4 @@
-# PortableStations
+[# PortableStations
 
 Open useful vanilla workstations from anywhere on your server.
 
@@ -54,3 +54,4 @@ The built JAR is placed in `build/libs/`.
 ## License
 
 No license is currently specified in the repository.
+](https://modrinth.com/mod/simple-quick-homes)
