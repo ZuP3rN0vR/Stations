@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "portablestations",
+  "version": "${version}",
+  "name": "PortableStations",
+  "description": "Open vanilla utility workstations through server-side commands.",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "com.example.portablestations.PortableStations"
+    ]
+  },
+  "mixins": [
+    "portablestations.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "fabric-api": ">=0.169.4"
+  }
+}
